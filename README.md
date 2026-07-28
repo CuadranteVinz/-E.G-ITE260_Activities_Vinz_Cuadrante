@@ -1,0 +1,1 @@
+# -E.G-ITE260_Activities_Vinz_Cuadrante
